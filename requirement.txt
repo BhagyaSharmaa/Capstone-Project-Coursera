@@ -1,0 +1,5 @@
+flask
+pandas
+pytest
+matplotlib
+pytest-cov
